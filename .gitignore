@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# SQLite database
+*.db
+chat_app.db
+
+# Virtual environment
+venv/
+
+# VS Code
+.vscode/
